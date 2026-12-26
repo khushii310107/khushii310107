@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Khushi Patel
 
-<!--
-**khushii310107/khushii310107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Computer Science undergraduate at VIT Vellore
+and a member of the IEEE Computer Society.
 
-Here are some ideas to get you started:
+My interest in computer networks has gradually led me towards
+cloud computing and backend development. I'm particularly interested
+in how applications are deployed, monitored and scaled.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of coursework, I'm exploring applied AI and getting
+more involved in open source.
+
+<br>
+
+### Technologies
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,git,linux,vscode&theme=dark" />
+
+<br>
+
+### What I'm working on
+
+**Network Telemetry & Anomaly Detection**  
+Exploring network performance and anomaly detection using
+Python, Mininet and Open vSwitch.
+
+**UptimeIQ — In planning**  
+A cloud-based SaaS platform for monitoring website availability,
+response times and service incidents.
+
+<br>
+
+### Currently exploring
+
+`AWS` `Docker` `FastAPI` `CI/CD` `Machine Learning`
+
+---
+
+<sub>VIT Vellore · Computer Science & Engineering · Class of 2029</sub>
